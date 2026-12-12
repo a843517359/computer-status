@@ -1,0 +1,49 @@
+PawnIO hardware access driver
+============================
+
+QingMonitor includes the unchanged official PawnIO 2.2.0 installer as an optional
+local prerequisite for CPU sensor access through LibreHardwareMonitorLib.
+The driver is not installed automatically. The user must press the installation
+button, authorize the Windows administrator prompt and complete the installer.
+No device ACLs or Windows security features are changed by QingMonitor.
+
+Official website (describes the digitally signed official distribution):
+https://pawnio.eu/
+
+Official release:
+https://github.com/namazso/PawnIO.Setup/releases/tag/2.2.0
+
+Installer:
+https://github.com/namazso/PawnIO.Setup/releases/download/2.2.0/PawnIO_setup.exe
+
+SHA256, published by GitHub on the official release assets page:
+1f519a22e47187f70a1379a48ca604981c4fcf694f4e65b734aaa74a9fba3032
+https://github.com/namazso/PawnIO.Setup/releases/expanded_assets/2.2.0
+
+QingMonitor checks this pinned SHA256 before starting the installer. It launches
+the normal interactive installation using -install, with Windows UAC elevation.
+It does not use silent installation or force a restart. Installation or repair
+may require a system restart, as explained by the official installer.
+
+Source and license:
+https://github.com/namazso/PawnIO
+https://github.com/namazso/PawnIO/blob/master/COPYING
+
+The current official source is licensed under GNU GPL version 2 or later with
+the exception stated in its README for independent programs communicating solely
+through the device IO control interface. The exception does not include modules
+communicating through the Pawn interface. Refer to the upstream license for the
+complete terms; PawnIO must not be described as MIT-licensed.
+
+CPU readings normally require both the PawnIO driver and an elevated sensor
+process. Version 2.2.0 supports exposing the device to non-administrators but the
+release notes advise against it; QingMonitor does not enable that option.
+AMD GPU temperature readings use the installed AMD display driver's ADL APIs
+and do not require the PawnIO driver.
+
+LibreHardwareMonitorLib 0.9.6 is a separate MPL-2.0-licensed component:
+https://github.com/LibreHardwareMonitor/LibreHardwareMonitor/tree/v0.9.6
+https://www.nuget.org/packages/LibreHardwareMonitorLib/0.9.6
+
+This notice records component provenance and does not replace upstream license
+texts. Keep the upstream license files with any redistributed binaries.

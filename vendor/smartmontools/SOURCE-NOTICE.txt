@@ -1,0 +1,24 @@
+smartmontools 7.5 / smartctl 7.5 r5714, Windows x64
+
+Unmodified independent command line executable from the official signed release:
+https://github.com/smartmontools/smartmontools/releases/tag/RELEASE_7_5
+https://github.com/smartmontools/smartmontools/releases/download/RELEASE_7_5/smartmontools-7.5.win32-setup.exe
+
+Copyright (C) 2002-25 Bruce Allen, Christian Franke, and contributors.
+License: GNU GPL version 2 or, at your option, any later version.
+See COPYING.txt and AUTHORS.txt. No warranty. No source code was modified.
+
+The corresponding complete official source archive is included in:
+source/smartmontools-7.5.tar.gz
+https://github.com/smartmontools/smartmontools/releases/download/RELEASE_7_5/smartmontools-7.5.tar.gz
+
+The source archive includes INSTALL, Makefile.am, configure scripts,
+os_win32 build support and the upstream licensing notices. The Windows
+release was built with GCC 10-win32 and MinGW-w64 8.0.0; see --version
+and upstream build instructions. The release executable is used unchanged.
+
+QingMonitor starts this tool as a separate process and reads its JSON output.
+It does not install smartd, modify the system PATH, register a service, or
+automatically enable SMART or run device self-tests. Keep this directory,
+the license, corresponding source archive and smartmontools-lock.json
+together when redistributing the complete package.

@@ -1,0 +1,68 @@
+{
+  "version": "7.5",
+  "revision": "5714",
+  "architecture": "x64",
+  "license": "GPL-2.0-or-later",
+  "release": "https://github.com/smartmontools/smartmontools/releases/tag/RELEASE_7_5",
+  "installer": {
+    "url": "https://github.com/smartmontools/smartmontools/releases/download/RELEASE_7_5/smartmontools-7.5.win32-setup.exe",
+    "sha256": "896337fcc253220614cf8cdbd5cf2321c5aa326a37a04160a672a281e6104c70",
+    "signature": "SignPath Foundation (Valid at download)"
+  },
+  "source": {
+    "url": "https://github.com/smartmontools/smartmontools/releases/download/RELEASE_7_5/smartmontools-7.5.tar.gz",
+    "sha256": "690b83ca331378da9ea0d9d61008c4b22dde391387b9bbad7f29387f2595f76e"
+  },
+  "files": [
+    {
+      "path": "AUTHORS.txt",
+      "sha256": "f8cd642bf9fb460264ee221e5b2b58f4c0d6f1a038ac962693fd14b911a9bb98",
+      "size": 2182
+    },
+    {
+      "path": "checksums64.txt",
+      "sha256": "0e18d22d613ce78ea883e53508bed61b90778d99d296979406ffb842260e25bc",
+      "size": 1963
+    },
+    {
+      "path": "COPYING.txt",
+      "sha256": "189b1af95d661151e054cea10c91b3d754e4de4d3fecfb074c1fb29476f7167b",
+      "size": 18431
+    },
+    {
+      "path": "drivedb.h",
+      "sha256": "dd39c6a520d38895da61923fe26fe7c9c5eb3f42325f2e4477a06ed7a61966d0",
+      "size": 267943
+    },
+    {
+      "path": "INSTALL.txt",
+      "sha256": "0e63b1c83a035978e563251ed6e0ce93a88c5ff2666cef6fa9eab891408d4246",
+      "size": 18740
+    },
+    {
+      "path": "README.txt",
+      "sha256": "49c814dbd71bba397b2c8a3c7d624b8cc6169b5c5e188a0977a25c8208d1ef9a",
+      "size": 3052
+    },
+    {
+      "path": "smartctl.8.html",
+      "sha256": "a4d4c50377b911bb3c3fe2cdffd1791cb7a6506ffd767e638fbcfe520e7c2837",
+      "size": 105280
+    },
+    {
+      "path": "smartctl.exe",
+      "sha256": "b5db94e5082c042be44994b7a4fa8f7b5c8e713b2ab1c9a560d8f7a7995ea27d",
+      "size": 1165312
+    },
+    {
+      "path": "SOURCE-NOTICE.txt",
+      "sha256": "f07dde3395b217d2dbbb932f860cb54a43fbf55b83c1f42cfd1269b554569fa1",
+      "size": 1368
+    },
+    {
+      "path": "source/smartmontools-7.5.tar.gz",
+      "sha256": "690b83ca331378da9ea0d9d61008c4b22dde391387b9bbad7f29387f2595f76e",
+      "size": 1122317
+    }
+  ]
+}

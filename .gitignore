@@ -1,0 +1,35 @@
+dist/
+最新完整包/
+/build/
+data/
+*.docx
+*.log
+*.csv
+*.partial
+*.zip
+*.exe
+*.dll
+*.nupkg
+.env
+.env.*
+*.pfx
+*.key
+*.pem
+.vs/
+*.user
+*.suo
+*.pdb
+
+# Dependency caches and extracted runtime files
+/vendor/packages/
+/vendor/downloads/
+/vendor/runtime/
+/vendor/hardware/
+/vendor/smartmontools/*
+!/vendor/smartmontools/SOURCE-NOTICE.txt
+
+# Local delivery notes and one-off updaters for old dist/ staging directories
+/AGENTS.md
+/activate-sensors.ps1
+/update-hover.ps1
+/update-local.ps1

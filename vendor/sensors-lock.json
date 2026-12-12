@@ -1,0 +1,572 @@
+{
+  "schemaVersion": 1,
+  "target": "net472/win-x64",
+  "rootPackage": "LibreHardwareMonitorLib/0.9.6",
+  "resolutionNotes": [
+    "Dependency groups select the nearest compatible .NET Framework group, preferring it over netstandard2.0.",
+    "HidSharp has no dependencies and uses its net35 .NET Framework assembly.",
+    "System.Management 10.0.2 has lib/net462/_._ and resolves to the Windows .NET Framework System.Management assembly; do not copy its netstandard placeholder.",
+    "BlackSharp.Core 1.0.7 satisfies both DiskInfoToolkit >= 1.0.7 and RAMSPDToolkit-NDD >= 1.0.4.",
+    "Build-only analyzer packages and incompatible runtime assets are not included.",
+    "Third-party runtime DLLs are unmodified. Source repositories and exact commits are identified where provided in the published nuspec."
+  ],
+  "packages": [
+    {
+      "id": "LibreHardwareMonitorLib",
+      "version": "0.9.6",
+      "url": "https://api.nuget.org/v3-flatcontainer/librehardwaremonitorlib/0.9.6/librehardwaremonitorlib.0.9.6.nupkg",
+      "sha256": "60db5e0d9135f4658b385cae139d3b9eaeac0a8e867d322d20b5dbe4c4039197",
+      "length": 7161119,
+      "selectedFramework": ".NETFramework4.7.2",
+      "dependencies": [
+        {
+          "id": "DiskInfoToolkit",
+          "minimumVersion": "1.1.2"
+        },
+        {
+          "id": "HidSharp",
+          "minimumVersion": "2.6.4"
+        },
+        {
+          "id": "RAMSPDToolkit-NDD",
+          "minimumVersion": "1.4.2"
+        },
+        {
+          "id": "System.Management",
+          "minimumVersion": "10.0.2"
+        },
+        {
+          "id": "System.Memory",
+          "minimumVersion": "4.6.3"
+        },
+        {
+          "id": "System.Threading.AccessControl",
+          "minimumVersion": "10.0.3"
+        }
+      ],
+      "frameworkAssemblies": [],
+      "runtimeAssets": [
+        {
+          "file": "LibreHardwareMonitorLib.dll",
+          "entry": "runtimes/win-x64/lib/net472/LibreHardwareMonitorLib.dll",
+          "sha256": "6ebc194316536ba61af5be24508ad9fcbb2ecc685e716c12e787c79530f66bf0",
+          "length": 1203200,
+          "assemblyName": "LibreHardwareMonitorLib, Version=0.9.6.0, Culture=neutral, PublicKeyToken=null",
+          "publicKeyToken": ""
+        }
+      ],
+      "authors": "LibreHardwareMonitorLib",
+      "copyright": "LibreHardwareMonitor",
+      "license": "MPL-2.0",
+      "licenseFile": "MPL-2.0.txt",
+      "projectUrl": "https://github.com/LibreHardwareMonitor/LibreHardwareMonitor",
+      "repositoryUrl": "https://github.com/LibreHardwareMonitor/LibreHardwareMonitor",
+      "repositoryCommit": "3d331e3370efb858411f19511373eff65a218701",
+      "sourceUrl": "https://github.com/LibreHardwareMonitor/LibreHardwareMonitor/tree/3d331e3370efb858411f19511373eff65a218701",
+      "packageNotices": [
+        {
+          "file": "LibreHardwareMonitorLib.nuspec",
+          "entry": "LibreHardwareMonitorLib.nuspec",
+          "sha256": "74cffddf13444ceef384ad2acbe4b08edba35ef248aff9fc1122abcf44b14801"
+        }
+      ]
+    },
+    {
+      "id": "DiskInfoToolkit",
+      "version": "1.1.2",
+      "url": "https://api.nuget.org/v3-flatcontainer/diskinfotoolkit/1.1.2/diskinfotoolkit.1.1.2.nupkg",
+      "sha256": "a997f0b3701e20b2ab9296e07ee4f74f877e75015277fb6bd314ade1e2c4db13",
+      "length": 4333121,
+      "selectedFramework": ".NETFramework4.7.2",
+      "dependencies": [
+        {
+          "id": "BlackSharp.Core",
+          "minimumVersion": "1.0.7"
+        },
+        {
+          "id": "System.Memory",
+          "minimumVersion": "4.6.3"
+        }
+      ],
+      "frameworkAssemblies": [],
+      "runtimeAssets": [
+        {
+          "file": "DiskInfoToolkit.dll",
+          "entry": "lib/net472/DiskInfoToolkit.dll",
+          "sha256": "1acbf51b3c10c51c986cf43021680d34a2e38d9a5ba652bcfa9a1b5f7fc09800",
+          "length": 903680,
+          "assemblyName": "DiskInfoToolkit, Version=1.1.2.0, Culture=neutral, PublicKeyToken=null",
+          "publicKeyToken": ""
+        }
+      ],
+      "authors": "DiskInfoToolkit",
+      "copyright": "Florian K.",
+      "license": "MPL-2.0",
+      "licenseFile": "MPL-2.0.txt",
+      "projectUrl": "https://github.com/Blacktempel/DiskInfoToolkit",
+      "repositoryUrl": "https://github.com/Blacktempel/DiskInfoToolkit",
+      "repositoryCommit": "25319eae5781e75bcf141e844ceab2afe94d40ea",
+      "sourceUrl": "https://github.com/Blacktempel/DiskInfoToolkit/tree/25319eae5781e75bcf141e844ceab2afe94d40ea",
+      "packageNotices": [
+        {
+          "file": "DiskInfoToolkit.nuspec",
+          "entry": "DiskInfoToolkit.nuspec",
+          "sha256": "51fb967d8fcf5621aa5a506ec6c72a2c926f5f8e04f71fa525eababfb1743334"
+        }
+      ]
+    },
+    {
+      "id": "HidSharp",
+      "version": "2.6.4",
+      "url": "https://api.nuget.org/v3-flatcontainer/hidsharp/2.6.4/hidsharp.2.6.4.nupkg",
+      "sha256": "cf55d4b4d7b42dc1d8496b7b592ba00d1ecd48a70bc07bd8dabd3e9976d108e7",
+      "length": 1175217,
+      "selectedFramework": "net35",
+      "dependencies": [],
+      "frameworkAssemblies": [],
+      "runtimeAssets": [
+        {
+          "file": "HidSharp.dll",
+          "entry": "lib/net35/HidSharp.dll",
+          "sha256": "d86690efde30ea9179f669320f39148853793b743a98b531afeaf30598e22f54",
+          "length": 262792,
+          "assemblyName": "HidSharp, Version=2.6.4.0, Culture=neutral, PublicKeyToken=null",
+          "publicKeyToken": ""
+        }
+      ],
+      "authors": "James F. Bellinger",
+      "copyright": "Copyright 2010-2025 James Bellinger",
+      "license": "Apache-2.0",
+      "licenseFile": "HidSharp-LICENSE.txt",
+      "projectUrl": "https://software.seekye.com/hidsharp",
+      "repositoryUrl": "https://github.com/SeekHisKingdom/HIDSharp",
+      "repositoryCommit": "",
+      "sourceUrl": "https://software.seekye.com/files/oss/hidsharp/HIDSharp264.zip",
+      "packageNotices": [
+        {
+          "file": "HidSharp.nuspec",
+          "entry": "HidSharp.nuspec",
+          "sha256": "53bbd0f12c642fecb3e8339609636e0be29150411510ab12a0df4634b1d586c2"
+        },
+        {
+          "file": "HidSharp-LICENSE.txt",
+          "entry": "LICENSE.txt",
+          "sha256": "b065e07179f06490c96bf946e73f821086b2f29efde395f092aea69a907eae16"
+        }
+      ]
+    },
+    {
+      "id": "RAMSPDToolkit-NDD",
+      "version": "1.4.2",
+      "url": "https://api.nuget.org/v3-flatcontainer/ramspdtoolkit-ndd/1.4.2/ramspdtoolkit-ndd.1.4.2.nupkg",
+      "sha256": "57c893824a68c71538055f242586616d4205a671c300897c21b2a6f88270ce64",
+      "length": 543375,
+      "selectedFramework": ".NETFramework4.7.2",
+      "dependencies": [
+        {
+          "id": "BlackSharp.Core",
+          "minimumVersion": "1.0.4"
+        },
+        {
+          "id": "System.Management",
+          "minimumVersion": "10.0.0"
+        }
+      ],
+      "frameworkAssemblies": [],
+      "runtimeAssets": [
+        {
+          "file": "RAMSPDToolkit-NDD.dll",
+          "entry": "lib/net472/RAMSPDToolkit-NDD.dll",
+          "sha256": "b6882354c7c8ec186617e421507743dbfae09c5c1fc24cef76a1d0c0c26651de",
+          "length": 233472,
+          "assemblyName": "RAMSPDToolkit-NDD, Version=1.4.2.0, Culture=neutral, PublicKeyToken=null",
+          "publicKeyToken": ""
+        }
+      ],
+      "authors": "RAMSPDToolkit-NDD",
+      "copyright": "Florian K.",
+      "license": "MPL-2.0",
+      "licenseFile": "MPL-2.0.txt",
+      "projectUrl": "https://github.com/Blacktempel/RAMSPDToolkit",
+      "repositoryUrl": "https://github.com/Blacktempel/RAMSPDToolkit",
+      "repositoryCommit": "3b47b960e0830fef344624ad5e389675d5f0a1ce",
+      "sourceUrl": "https://github.com/Blacktempel/RAMSPDToolkit/tree/3b47b960e0830fef344624ad5e389675d5f0a1ce",
+      "packageNotices": [
+        {
+          "file": "RAMSPDToolkit-NDD.nuspec",
+          "entry": "RAMSPDToolkit-NDD.nuspec",
+          "sha256": "bd7c448bcae8e74c5ea0c9f6b34e9aa2927fe83b0c8c4002546d0738598946df"
+        }
+      ]
+    },
+    {
+      "id": "BlackSharp.Core",
+      "version": "1.0.7",
+      "url": "https://api.nuget.org/v3-flatcontainer/blacksharp.core/1.0.7/blacksharp.core.1.0.7.nupkg",
+      "sha256": "4f713fe18ee7c85a7c49f28309adaa815714333326aa81fd4d4a81619ecaa0ab",
+      "length": 167241,
+      "selectedFramework": ".NETFramework4.7.2",
+      "dependencies": [],
+      "frameworkAssemblies": [],
+      "runtimeAssets": [
+        {
+          "file": "BlackSharp.Core.dll",
+          "entry": "lib/net472/BlackSharp.Core.dll",
+          "sha256": "cafb93afcc8d8a367e21f619673d05c06887d8964867fed1371f02ded1cd3e23",
+          "length": 32768,
+          "assemblyName": "BlackSharp.Core, Version=1.0.7.0, Culture=neutral, PublicKeyToken=null",
+          "publicKeyToken": ""
+        }
+      ],
+      "authors": "BlackSharp.Core",
+      "copyright": "Florian K.",
+      "license": "MPL-2.0",
+      "licenseFile": "MPL-2.0.txt",
+      "projectUrl": "https://github.com/Blacktempel/BlackSharp",
+      "repositoryUrl": "https://github.com/Blacktempel/BlackSharp",
+      "repositoryCommit": "c70b735c6cec123ee8a046ac4a0bc6c606f52cf0",
+      "sourceUrl": "https://github.com/Blacktempel/BlackSharp/tree/c70b735c6cec123ee8a046ac4a0bc6c606f52cf0",
+      "packageNotices": [
+        {
+          "file": "BlackSharp.Core.nuspec",
+          "entry": "BlackSharp.Core.nuspec",
+          "sha256": "50eec9d5f705951fd1a1b1ba79cc5fc3f65ca69b25204d377e64bfcc3b15dbfb"
+        }
+      ]
+    },
+    {
+      "id": "System.Management",
+      "version": "10.0.2",
+      "url": "https://api.nuget.org/v3-flatcontainer/system.management/10.0.2/system.management.10.0.2.nupkg",
+      "sha256": "bb40e7e33254bd2a5fb66b6f476e1e9ea28f0f1c403172696afdbfb1f8b06221",
+      "length": 801592,
+      "selectedFramework": ".NETFramework4.6.2",
+      "dependencies": [],
+      "frameworkAssemblies": [
+        "System.Management"
+      ],
+      "runtimeAssets": [],
+      "authors": "Microsoft",
+      "copyright": "© Microsoft Corporation. All rights reserved.",
+      "license": "MIT",
+      "licenseFile": "MIT-Microsoft.txt",
+      "projectUrl": "https://dot.net/",
+      "repositoryUrl": "https://github.com/dotnet/dotnet",
+      "repositoryCommit": "44525024595742ebe09023abe709df51de65009b",
+      "sourceUrl": "https://github.com/dotnet/dotnet/tree/44525024595742ebe09023abe709df51de65009b",
+      "packageNotices": [
+        {
+          "file": "System.Management.nuspec",
+          "entry": "System.Management.nuspec",
+          "sha256": "c9792328dab4bd3495e35e65c3a35e734da242f23d909892b21d4039a3577007"
+        }
+      ]
+    },
+    {
+      "id": "System.Memory",
+      "version": "4.6.3",
+      "url": "https://api.nuget.org/v3-flatcontainer/system.memory/4.6.3/system.memory.4.6.3.nupkg",
+      "sha256": "26078aeb758c9ae985e8bf851f973026061da6a5eb4837204d0c2d2204c72955",
+      "length": 192935,
+      "selectedFramework": ".NETFramework4.6.2",
+      "dependencies": [
+        {
+          "id": "System.Buffers",
+          "minimumVersion": "4.6.1"
+        },
+        {
+          "id": "System.Numerics.Vectors",
+          "minimumVersion": "4.6.1"
+        },
+        {
+          "id": "System.Runtime.CompilerServices.Unsafe",
+          "minimumVersion": "6.1.2"
+        }
+      ],
+      "frameworkAssemblies": [],
+      "runtimeAssets": [
+        {
+          "file": "System.Memory.dll",
+          "entry": "lib/net462/System.Memory.dll",
+          "sha256": "d5e8e4866f9cfa66f7765660f84b210198893e55335487afe5ebda342c0e913d",
+          "length": 145200,
+          "assemblyName": "System.Memory, Version=4.0.5.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51",
+          "publicKeyToken": "cc7b13ffcd2ddd51"
+        }
+      ],
+      "authors": "Microsoft",
+      "copyright": "© Microsoft Corporation. All rights reserved.",
+      "license": "MIT",
+      "licenseFile": "MIT-Microsoft.txt",
+      "projectUrl": "https://github.com/dotnet/maintenance-packages",
+      "repositoryUrl": "https://github.com/dotnet/maintenance-packages",
+      "repositoryCommit": "f62ca0009b038cab4725a720f386623a969d73ad",
+      "sourceUrl": "https://github.com/dotnet/maintenance-packages/tree/f62ca0009b038cab4725a720f386623a969d73ad",
+      "packageNotices": [
+        {
+          "file": "System.Memory.nuspec",
+          "entry": "System.Memory.nuspec",
+          "sha256": "98fc2db30bed06f405323c9899ae51486acf2e284ab775eb62afe41d6dd1f82d"
+        }
+      ]
+    },
+    {
+      "id": "System.Buffers",
+      "version": "4.6.1",
+      "url": "https://api.nuget.org/v3-flatcontainer/system.buffers/4.6.1/system.buffers.4.6.1.nupkg",
+      "sha256": "b00451e91d016fbec091ad1e361f3a7015e1d91d4047f7e48a74455b2a673d79",
+      "length": 67724,
+      "selectedFramework": ".NETFramework4.6.2",
+      "dependencies": [],
+      "frameworkAssemblies": [],
+      "runtimeAssets": [
+        {
+          "file": "System.Buffers.dll",
+          "entry": "lib/net462/System.Buffers.dll",
+          "sha256": "2d78d770c9cb997199154ae8c018b9f1d1efbc86729f7264dde6dbad2a12cac3",
+          "length": 23816,
+          "assemblyName": "System.Buffers, Version=4.0.5.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51",
+          "publicKeyToken": "cc7b13ffcd2ddd51"
+        }
+      ],
+      "authors": "Microsoft",
+      "copyright": "© Microsoft Corporation. All rights reserved.",
+      "license": "MIT",
+      "licenseFile": "MIT-Microsoft.txt",
+      "projectUrl": "https://github.com/dotnet/maintenance-packages",
+      "repositoryUrl": "https://github.com/dotnet/maintenance-packages",
+      "repositoryCommit": "6b84308c9ad012f53240d72c1d716d7e42546483",
+      "sourceUrl": "https://github.com/dotnet/maintenance-packages/tree/6b84308c9ad012f53240d72c1d716d7e42546483",
+      "packageNotices": [
+        {
+          "file": "System.Buffers.nuspec",
+          "entry": "System.Buffers.nuspec",
+          "sha256": "be89a209f57ae6cd84ca406ee73762d7eb3fe686198a3e6032e6c77e90e9cb8d"
+        }
+      ]
+    },
+    {
+      "id": "System.Numerics.Vectors",
+      "version": "4.6.1",
+      "url": "https://api.nuget.org/v3-flatcontainer/system.numerics.vectors/4.6.1/system.numerics.vectors.4.6.1.nupkg",
+      "sha256": "2bc500a86dcb02f2032d6d877f9e2d6e9e4a79080e57239b4198679d4031f2c7",
+      "length": 136872,
+      "selectedFramework": ".NETFramework4.6.2",
+      "dependencies": [],
+      "frameworkAssemblies": [
+        "System.Numerics"
+      ],
+      "runtimeAssets": [
+        {
+          "file": "System.Numerics.Vectors.dll",
+          "entry": "lib/net462/System.Numerics.Vectors.dll",
+          "sha256": "20c2fa81b8c70d651099d762954f285fd4f942e63b2d7217c145dab8d4b2f4c9",
+          "length": 110344,
+          "assemblyName": "System.Numerics.Vectors, Version=4.1.6.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a",
+          "publicKeyToken": "b03f5f7f11d50a3a"
+        }
+      ],
+      "authors": "Microsoft",
+      "copyright": "© Microsoft Corporation. All rights reserved.",
+      "license": "MIT",
+      "licenseFile": "MIT-Microsoft.txt",
+      "projectUrl": "https://github.com/dotnet/maintenance-packages",
+      "repositoryUrl": "https://github.com/dotnet/maintenance-packages",
+      "repositoryCommit": "6b84308c9ad012f53240d72c1d716d7e42546483",
+      "sourceUrl": "https://github.com/dotnet/maintenance-packages/tree/6b84308c9ad012f53240d72c1d716d7e42546483",
+      "packageNotices": [
+        {
+          "file": "System.Numerics.Vectors.nuspec",
+          "entry": "System.Numerics.Vectors.nuspec",
+          "sha256": "15440dd053506902802cdfaab77d05688a18e120bff464bf03c61636fbab1014"
+        }
+      ]
+    },
+    {
+      "id": "System.Runtime.CompilerServices.Unsafe",
+      "version": "6.1.2",
+      "url": "https://api.nuget.org/v3-flatcontainer/system.runtime.compilerservices.unsafe/6.1.2/system.runtime.compilerservices.unsafe.6.1.2.nupkg",
+      "sha256": "5f6a7f53af3465f92beb6da873ebe0e496206c313313b98badee4355a6b25937",
+      "length": 75106,
+      "selectedFramework": ".NETFramework4.6.2",
+      "dependencies": [],
+      "frameworkAssemblies": [
+        "mscorlib"
+      ],
+      "runtimeAssets": [
+        {
+          "file": "System.Runtime.CompilerServices.Unsafe.dll",
+          "entry": "lib/net462/System.Runtime.CompilerServices.Unsafe.dll",
+          "sha256": "08cbd7278b66f1e68425a82d4b97181a4130d93e3dd91831407aba7212ccdacf",
+          "length": 19256,
+          "assemblyName": "System.Runtime.CompilerServices.Unsafe, Version=6.0.3.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a",
+          "publicKeyToken": "b03f5f7f11d50a3a"
+        }
+      ],
+      "authors": "Microsoft",
+      "copyright": "© Microsoft Corporation. All rights reserved.",
+      "license": "MIT",
+      "licenseFile": "MIT-Microsoft.txt",
+      "projectUrl": "https://github.com/dotnet/maintenance-packages",
+      "repositoryUrl": "https://github.com/dotnet/maintenance-packages",
+      "repositoryCommit": "f62ca0009b038cab4725a720f386623a969d73ad",
+      "sourceUrl": "https://github.com/dotnet/maintenance-packages/tree/f62ca0009b038cab4725a720f386623a969d73ad",
+      "packageNotices": [
+        {
+          "file": "System.Runtime.CompilerServices.Unsafe.nuspec",
+          "entry": "System.Runtime.CompilerServices.Unsafe.nuspec",
+          "sha256": "79f5f27fd1038d84896f0dc80cca839d66b8d4df8024f805961534b174d01909"
+        }
+      ]
+    },
+    {
+      "id": "System.Threading.AccessControl",
+      "version": "10.0.3",
+      "url": "https://api.nuget.org/v3-flatcontainer/system.threading.accesscontrol/10.0.3/system.threading.accesscontrol.10.0.3.nupkg",
+      "sha256": "9f4f28238e13c6cc47b789a4a1d5647997747594dfcfd45c1526f9b671cde073",
+      "length": 232426,
+      "selectedFramework": ".NETFramework4.6.2",
+      "dependencies": [
+        {
+          "id": "System.Security.AccessControl",
+          "minimumVersion": "6.0.0"
+        },
+        {
+          "id": "System.Security.Principal.Windows",
+          "minimumVersion": "5.0.0"
+        }
+      ],
+      "frameworkAssemblies": [],
+      "runtimeAssets": [
+        {
+          "file": "System.Threading.AccessControl.dll",
+          "entry": "lib/net462/System.Threading.AccessControl.dll",
+          "sha256": "5e3a3902f04f840c0fc1f9c2f249f804f6cfdf7901b2e06778bc2a4603ae4694",
+          "length": 34568,
+          "assemblyName": "System.Threading.AccessControl, Version=10.0.0.3, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a",
+          "publicKeyToken": "b03f5f7f11d50a3a"
+        }
+      ],
+      "authors": "Microsoft",
+      "copyright": "© Microsoft Corporation. All rights reserved.",
+      "license": "MIT",
+      "licenseFile": "MIT-Microsoft.txt",
+      "projectUrl": "https://dot.net/",
+      "repositoryUrl": "https://github.com/dotnet/dotnet",
+      "repositoryCommit": "c2435c3e0f46de784341ac3ed62863ce77e117b4",
+      "sourceUrl": "https://github.com/dotnet/dotnet/tree/c2435c3e0f46de784341ac3ed62863ce77e117b4",
+      "packageNotices": [
+        {
+          "file": "System.Threading.AccessControl.nuspec",
+          "entry": "System.Threading.AccessControl.nuspec",
+          "sha256": "1fb4454e9a4ddacd96bb35c0fba135629910294bebf968dc34851a81486e723a"
+        }
+      ]
+    },
+    {
+      "id": "System.Security.AccessControl",
+      "version": "6.0.0",
+      "url": "https://api.nuget.org/v3-flatcontainer/system.security.accesscontrol/6.0.0/system.security.accesscontrol.6.0.0.nupkg",
+      "sha256": "a8ec961016cdaf7123c92f9eb451bcff331bb8f8c0f8ef9d8bbd7b24ff42c728",
+      "length": 322676,
+      "selectedFramework": ".NETFramework4.6.1",
+      "dependencies": [
+        {
+          "id": "System.Security.Principal.Windows",
+          "minimumVersion": "5.0.0"
+        }
+      ],
+      "frameworkAssemblies": [],
+      "runtimeAssets": [
+        {
+          "file": "System.Security.AccessControl.dll",
+          "entry": "runtimes/win/lib/net461/System.Security.AccessControl.dll",
+          "sha256": "ff14c5f628b9a6798d173aefbba0a43d61e66f715108e2576ac0d3dfab9071d0",
+          "length": 35952,
+          "assemblyName": "System.Security.AccessControl, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a",
+          "publicKeyToken": "b03f5f7f11d50a3a"
+        }
+      ],
+      "authors": "Microsoft",
+      "copyright": "© Microsoft Corporation. All rights reserved.",
+      "license": "MIT",
+      "licenseFile": "MIT-Microsoft.txt",
+      "projectUrl": "https://dot.net/",
+      "repositoryUrl": "https://github.com/dotnet/runtime",
+      "repositoryCommit": "4822e3c3aa77eb82b2fb33c9321f923cf11ddde6",
+      "sourceUrl": "https://github.com/dotnet/runtime/tree/4822e3c3aa77eb82b2fb33c9321f923cf11ddde6",
+      "packageNotices": [
+        {
+          "file": "System.Security.AccessControl.nuspec",
+          "entry": "System.Security.AccessControl.nuspec",
+          "sha256": "bfaacdd4047732b958786e32b4ac7795634aed53d3835134810e26e28d6a7048"
+        },
+        {
+          "file": "MIT-Microsoft.txt",
+          "entry": "LICENSE.TXT",
+          "sha256": "d7a68596ab69b06f51ca278a6545148e4269a9381c26d597c13df5d88e08cf5b"
+        }
+      ]
+    },
+    {
+      "id": "System.Security.Principal.Windows",
+      "version": "5.0.0",
+      "url": "https://api.nuget.org/v3-flatcontainer/system.security.principal.windows/5.0.0/system.security.principal.windows.5.0.0.nupkg",
+      "sha256": "081390c25f6f78592b28ada853c24514488a221fe9f9a24efaaf5373643ff3d6",
+      "length": 535022,
+      "selectedFramework": ".NETFramework4.6.1",
+      "dependencies": [],
+      "frameworkAssemblies": [
+        "mscorlib",
+        "System"
+      ],
+      "runtimeAssets": [
+        {
+          "file": "System.Security.Principal.Windows.dll",
+          "entry": "runtimes/win/lib/net461/System.Security.Principal.Windows.dll",
+          "sha256": "b4d8e15adc235d0e858e39b5133e5d00a4baa8c94f4f39e3b5e791b0f9c0c806",
+          "length": 18312,
+          "assemblyName": "System.Security.Principal.Windows, Version=5.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a",
+          "publicKeyToken": "b03f5f7f11d50a3a"
+        }
+      ],
+      "authors": "Microsoft",
+      "copyright": "© Microsoft Corporation. All rights reserved.",
+      "license": "MIT",
+      "licenseFile": "MIT-Microsoft.txt",
+      "projectUrl": "https://github.com/dotnet/runtime",
+      "repositoryUrl": "https://github.com/dotnet/runtime",
+      "repositoryCommit": "cf258a14b70ad9069470a108f13765e0e5988f51",
+      "sourceUrl": "https://github.com/dotnet/runtime/tree/cf258a14b70ad9069470a108f13765e0e5988f51",
+      "packageNotices": [
+        {
+          "file": "System.Security.Principal.Windows.nuspec",
+          "entry": "System.Security.Principal.Windows.nuspec",
+          "sha256": "ed55220555995a78dd6d708cf9bac9a86f6d93589cd427ef501c87ddbcbf5e83"
+        }
+      ]
+    }
+  ],
+  "upstreamNotices": [
+    {
+      "file": "MPL-2.0.txt",
+      "url": "https://raw.githubusercontent.com/LibreHardwareMonitor/LibreHardwareMonitor/3d331e3370efb858411f19511373eff65a218701/LICENSE",
+      "sha256": "1f256ecad192880510e84ad60474eab7589218784b9a50bc7ceee34c2b91f1d5"
+    },
+    {
+      "file": "LibreHardwareMonitor-README.md",
+      "url": "https://raw.githubusercontent.com/LibreHardwareMonitor/LibreHardwareMonitor/3d331e3370efb858411f19511373eff65a218701/README.md",
+      "sha256": "1ed82da6e9d10a45854bb48b7919b0f6551f2444aabbc973b9b47801b3835245"
+    },
+    {
+      "file": "LibreHardwareMonitor-THIRD-PARTY-NOTICES.txt",
+      "url": "https://raw.githubusercontent.com/LibreHardwareMonitor/LibreHardwareMonitor/3d331e3370efb858411f19511373eff65a218701/THIRD-PARTY-NOTICES.txt",
+      "sha256": "a60d5ee62f4d700caff38566f42874d554b8b530437c72804fb28b958cfbda9b"
+    },
+    {
+      "file": "HidSharp-NOTICE.txt",
+      "url": "https://raw.githubusercontent.com/SeekHisKingdom/HIDSharp/vine/NOTICE.txt",
+      "sha256": "e39d8e9ca1db9f38525935c9d11d22b6cc564e69e0336400822ed907413917da"
+    }
+  ]
+}
